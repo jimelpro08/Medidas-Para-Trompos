@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual de Medidas Jim</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="datos.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            <span class="logo-icon">⚙</span>
+            <div>
+                <h2>MANUAL DE MEDIDAS JIM</h2>
+                <p>MANUAL TÉCNICO INDUSTRIAL</p>
+            </div>
+        </div>
+
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#maquinas">Máquinas</a>
+            <a href="#categorias">Categorías</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="inicio">
+            <div class="hero-content">
+                <span class="tag">BIBLIOTECA TÉCNICA</span>
+                <h1>Medidas y referencias<br>
+                    <span>para fabricación</span>
+                </h1>
+                <p>
+                    Consulta las medidas, piezas, trazados y planos
+                    de las diferentes máquinas.
+                </p>
+
+                <a href="#maquinas" class="btn-primary">
+                    Explorar máquinas →
+                </a>
+            </div>
+        </section>
+
+        <section class="section" id="maquinas">
+            <div class="section-heading">
+                <div>
+                    <span class="tag">CATÁLOGO</span>
+                    <h2>Máquinas</h2>
+                    <p>Selecciona una máquina para consultar sus referencias.</p>
+                </div>
+            </div>
+
+            <div class="machine-grid" id="machineGrid"></div>
+        </section>
+
+        <section class="section" id="categorias">
+            <div class="section-heading">
+                <div>
+                    <span class="tag">REFERENCIAS</span>
+                    <h2>Categorías de medidas</h2>
+                </div>
+            </div>
+
+            <div class="category-grid" id="categoryGrid"></div>
+        </section>
+    </main>
+
+    <footer>
+        <h3>MANUAL DE MEDIDAS JIM</h3>
+        <p>Manual técnico industrial | 2026</p>
+    </footer>
+
+</body>
+</html>
