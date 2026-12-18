@@ -86,7 +86,7 @@ const registros = [
 
         imagen: "",
         plano: ""
-    }
+    },
 
 
     {
