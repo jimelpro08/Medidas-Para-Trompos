@@ -87,6 +87,46 @@ const registros = [
         imagen: "",
         plano: ""
     }
+
+
+    {
+        maquina: "Trompos",
+        modelo: "Bolsa y media",
+        categoria: "medidas-corte",
+        codigo: "TR-002",
+        pieza: "Corte para tapa de la olla",
+
+        planchaOriginal: "120 x 240 cm",
+        grosor: "4 mm",
+
+        procedimiento: [
+            {
+                paso: 1,
+                titulo: "Corte de largo",
+                detalle: "Cortar la plancha a 190 cm de largo."
+            },
+            {
+                paso: 2,
+                titulo: "Segundo corte",
+                detalle: "Girar la plancha y cortar a 95 cm."
+            },
+            {
+                paso: 3,
+                titulo: "Tercer corte",
+                detalle: "Girar nuevamente y cortar a 95 cm."
+            }
+        ],
+
+        medida: "95 x 95",
+        cantidad: 2,
+        unidad: "cm",
+
+        descripcion: "Plancha de 4 mm de grosor. Se obtienen dos piezas de 95 x 95 cm.",
+
+        imagen: "",
+        plano: ""
+    }
+
 ];
 
 
